@@ -1,0 +1,9 @@
+table tr:hover {
+  background-color: #f5f9ff;
+}
+input, button {
+  border-radius: 6px !important;
+}
+.card {
+  border-radius: 10px;
+}
